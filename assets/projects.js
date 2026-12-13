@@ -120,7 +120,7 @@ function dapCardHtml(ic) {
       <h5 class="ic-card-title">${ic.title} <span class="ic-card-part">- ${ic.part}</span></h5>
       <div class="ic-card-panes">
         <figure class="ic-pane">
-          <img decoding="async" class="zoomable" src="${ic.img}"${dapSize(ic.img)} alt="${ic.title} - ${ic.part} schematic" onclick="openLightbox(this.src,this.alt)">
+          <img decoding="async" referrerpolicy="no-referrer" class="zoomable" src="${ic.img}"${dapSize(ic.img)} alt="${ic.title} - ${ic.part} schematic" onclick="openLightbox(this.src,this.alt)">
           <figcaption>Schematic</figcaption>
         </figure>
       </div>
@@ -263,7 +263,7 @@ function togglePcbStackup(btn, key) {
   const slot = btn.closest('.pcb-stackup-wrap').querySelector('.pcb-stackup-slot');
   if (!slot.firstElementChild) {
     slot.innerHTML = `<div class="pcb-layer-grid pcb-stackup">${PCB_STACKUPS[key].map(l => `
-      <figure><img decoding="async" class="zoomable" src="${l.src}" width="${l.w}" height="${l.h}" alt="${l.label}" onclick="openLightbox(this.src,this.alt)"><figcaption>${l.label}</figcaption></figure>`).join('')}
+      <figure><img decoding="async" referrerpolicy="no-referrer" class="zoomable" src="${l.src}" width="${l.w}" height="${l.h}" alt="${l.label}" onclick="openLightbox(this.src,this.alt)"><figcaption>${l.label}</figcaption></figure>`).join('')}
     </div>`;
   }
   slot.hidden = !slot.hidden;
@@ -288,7 +288,7 @@ const projects = [
     wip:true,
     dates:"Sep '26 – Present",       // shown under the title on the project page
     html:`
-      <button class="detail-back" onclick="closeDetail()">← Back to Records</button>
+      <button class="detail-back" onclick="closeDetail()">← Back to Desktop</button>
       <h2 class="detail-title">Digital Audio Player</h2>
       <div class="detail-tags" style="margin-bottom:30px">
         <span class="detail-tag">Altium Designer</span>
@@ -540,7 +540,7 @@ const projects = [
     warg:true,
     dates:"Oct '26 – Present",       // shown under the title on the project page
     html:`
-      <button class="detail-back" onclick="closeDetail()">← Back to Records</button>
+      <button class="detail-back" onclick="closeDetail()">← Back to Desktop</button>
       <h2 class="detail-title">RasPi LTE HAT - WARG</h2>
       <div class="detail-tags" style="margin-bottom:30px">
         <span class="detail-tag">Altium Designer</span>
@@ -591,7 +591,7 @@ const projects = [
     dates:"Jun – Aug '26",       // shown under the title on the project page
     wet:true,
     html:`
-      <button class="detail-back" onclick="closeDetail()">← Back to Records</button>
+      <button class="detail-back" onclick="closeDetail()">← Back to Desktop</button>
       <h2 class="detail-title">DMX Handheld Tester</h2>
       <p class="detail-note">* Developed during my internship at WET Designs (Summer 2026).</p>
       <div class="detail-tags" style="margin-bottom:30px">
@@ -764,7 +764,7 @@ const projects = [
 
 `,
     html:`
-      <button class="detail-back" onclick="closeDetail()">← Back to Records</button>
+      <button class="detail-back" onclick="closeDetail()">← Back to Desktop</button>
       <h2 class="detail-title">Companion Robot</h2>
       <div class="detail-tags" style="margin-bottom:30px">
         <span class="detail-tag">SolidWorks</span>
@@ -828,7 +828,7 @@ const projects = [
     trackKey:'biotron',
     archived:true,          // shown under the Archived button on the home page
     html:`
-      <button class="detail-back" onclick="closeDetail()">← Back to Records</button>
+      <button class="detail-back" onclick="closeDetail()">← Back to Desktop</button>
       <h2 class="detail-title">Biotron</h2>
       <div class="detail-tags" style="margin-bottom:30px">
         <span class="detail-tag">Altium Designer</span>
@@ -867,7 +867,7 @@ const projects = [
     trackKey:'hockey',
     archived:true,          // shown under the Archived button on the home page
     html:`
-      <button class="detail-back" onclick="closeDetail()">← Back to Records</button>
+      <button class="detail-back" onclick="closeDetail()">← Back to Desktop</button>
       <h2 class="detail-title">Autonomous Air Hockey Defense Machine</h2>
       <div class="detail-tags" style="margin-bottom:30px">
         <span class="detail-tag">C++</span>
@@ -903,7 +903,7 @@ const projects = [
     archived:true,          // shown under the Archived button on the home page
     wet:true,
     html:`
-      <button class="detail-back" onclick="closeDetail()">← Back to Records</button>
+      <button class="detail-back" onclick="closeDetail()">← Back to Desktop</button>
       <h2 class="detail-title">Waterglo</h2>
       <p class="detail-note">* Developed during my internship at WET Designs (Summer 2026).</p>
       <div class="detail-tags" style="margin-bottom:30px">
@@ -935,7 +935,7 @@ const projects = [
     wip:true,
     locked:true,
     html:`
-      <button class="detail-back" onclick="closeDetail()">← Back to Records</button>
+      <button class="detail-back" onclick="closeDetail()">← Back to Desktop</button>
       <h2 class="detail-title">Weigl ProCommander HXi</h2>
       <p class="detail-note">* Developed during my internship at WET Designs (Summer 2026).</p>
       <div class="detail-tags" style="margin-bottom:30px">
