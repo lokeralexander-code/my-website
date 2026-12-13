@@ -309,6 +309,7 @@ const projects = [
         </div>
 
         <h3>PCB Revision 4</h3>
+        <p class="detail-note">* Revision in this case does not mean a new board, simply a revision of layout and routing before ordering.</p>
         <div class="dap-quad dap-pcb3">
           <figure><img decoding="async" class="zoomable" src="https://i.imgur.com/8Voxyw5.png" width="1380" height="1232" alt="PCB Revision 4, top" onclick="openLightbox(this.src,this.alt)"><figcaption>Top</figcaption></figure>
           <figure><img decoding="async" class="zoomable" src="https://i.imgur.com/Kyft4jB.png" width="1340" height="1232" alt="PCB Revision 4, bottom" onclick="openLightbox(this.src,this.alt)"><figcaption>Bottom</figcaption></figure>
